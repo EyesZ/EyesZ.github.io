@@ -12,7 +12,7 @@
     {{- with .Params.status }}<dt>status</dt><dd>{{ . }}</dd>{{ end }}
     {{- with .Params.stack }}<dt>stack</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
     {{- with .Params.repo }}<dt>repo</dt><dd><a href="{{ . }}">{{ . | replaceRE "^https?://" "" }}</a></dd>{{ end }}
-    {{- with .Params.url }}<dt>live</dt><dd><a href="{{ . }}">{{ . | replaceRE "^https?://" "" }}</a></dd>{{ end }}
+    {{- with .Params.live }}<dt>live</dt><dd><a href="{{ . }}">{{ . | replaceRE "^https?://" "" }}</a></dd>{{ end }}
   </dl>
   {{- end }}
 
