@@ -25,8 +25,8 @@ The visualizations are on their own site: **[eyesz.pt/AdventOfCode26](https://ey
 
 | Day | Puzzle | Visualization | Notes |
 |----:|--------|---------------|-------|
-| 1  | — | — | |
-| 2  | — | — | |
+| 1  | [Frequencies](https://adventofcode.com/2026/day/1) | [view](https://eyesz.pt/AdventOfCode26/day01/) | Sorted the ID frequencies and multiplied the most- and least-common counts. |
+| 2  | [Waypoint Robot](https://adventofcode.com/2026/day/2) | [view](https://eyesz.pt/AdventOfCode26/day02/) | Walked a robot along a repeating ROYGBV tape and summed the total distance. |
 | 3  | — | — | |
 | 4  | — | — | |
 | 5  | — | — | |
