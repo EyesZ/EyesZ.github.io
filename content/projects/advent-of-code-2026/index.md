@@ -27,7 +27,7 @@ The visualizations are on their own site: **[eyesz.pt/AdventOfCode26](https://ey
 |----:|--------|---------------|-------|
 | 1  | [Dusty Shed](https://adventofcode.com/2026/day/1) | [view](https://eyesz.pt/AdventOfCode26/day01/) | Sorted the ID frequencies and multiplied the most- and least-common counts. |
 | 2  | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [view](https://eyesz.pt/AdventOfCode26/day02/) | Walked a robot along a repeating ROYGBV tape and summed the total distance. |
-| 3  | [Foggy Forest](https://adventofcode.com/2026/day/3)| [view](https://eyesz.pt/AdventOfCode26/day03/) | Couting squares 2d map couter+++|
+| 3  | [Foggy Forest](https://adventofcode.com/2026/day/3)| [view](https://eyesz.pt/AdventOfCode26/day03/) | Couting squares 2d map counter+++|
 | 4  | — | — | |
 | 5  | — | — | |
 | 6  | — | — | |
